@@ -2,20 +2,19 @@ const projects = [
   {
     id: 1,
     num: "01",
-    type: "Data Engineering",
-    title: "SQL Data Warehouse for Sales Analytics",
+    type: "Data Analytics & Visualization",
+    title: "Super Store Sales Dashboard",
     description:
-      "Designed a SQL-based data warehouse by ingesting CSV data through Bronze, Silver, and Gold layers using ETL processes, Star Schema dimensional modeling, and Medallion Architecture for analytics readiness.",
-    image: null,
-    icon: "fas fa-database",
+      "Interactive Power BI dashboard built on the Super Store dataset, featuring KPI cards, monthly sales & profit trends, regional/state-level analysis, product & category rankings, customer-segment insights, payment-mode analysis, and shipping comparisons. Includes calculated metrics like delivery days and profit margin with interactive region filters.",
+    image: "./project-img/super-store-dashboard.png",
+    icon: "fas fa-chart-bar",
     tags: [
-      "SQL",
-      "ETL",
-      "Data Warehousing",
-      "Star Schema",
-      "Medallion Architecture",
+      "Power BI",
+      "DAX",
+      "KPI Dashboards",
+      "Sales Analytics",
     ],
-    github: "https://github.com/ashutosh-bhagat/SQL-Datawarehouse",
+    github: "https://github.com/ashutosh-bhagat/Super_Store_Analytics_BI",
     live: null,
   },
   {
@@ -40,7 +39,7 @@ const projects = [
   {
     id: 3,
     num: "03",
-    type: "Data Analytics & Viz",
+    type: "Data Analytics & Visualization",
     title: "DataLens — Govt. Data Visualization",
     description:
       "Built interactive visualizations using Matplotlib, Seaborn, and Plotly across Jupyter Notebooks with Panel to analyze and present complex government data trends through a dynamic interactive dashboard.",
@@ -61,6 +60,25 @@ const projects = [
   {
     id: 4,
     num: "04",
+    type: "Data Engineering",
+    title: "SQL Data Warehouse for Sales Analytics",
+    description:
+      "Designed a SQL-based data warehouse by ingesting CSV data through Bronze, Silver, and Gold layers using ETL processes, Star Schema dimensional modeling, and Medallion Architecture for analytics readiness.",
+    image: null,
+    icon: "fas fa-database",
+    tags: [
+      "SQL",
+      "ETL",
+      "Data Warehousing",
+      "Star Schema",
+      "Medallion Architecture",
+    ],
+    github: "https://github.com/ashutosh-bhagat/SQL-Datawarehouse",
+    live: null,
+  },
+  {
+    id: 5,
+    num: "05",
     type: "AI / NLP",
     title: "News-Catcher",
     description:

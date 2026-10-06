@@ -38,7 +38,7 @@ export default function Hero() {
 
             {/* Subtitle */}
             <p className="text-sm sm:text-base md:text-lg text-textMuted/80 leading-7 mb-6 sm:mb-8 max-w-lg">
-              Aspiring <strong className="text-white">Data Engineer</strong> &amp; <strong className="text-white">ML Developer</strong>
+              Aspiring <strong className="text-white">Data Analyst</strong> &amp; <strong className="text-white">ML Developer</strong>
                , specializing in <strong className="text-white">SQL</strong>, <strong className="text-white">ETL pipelines</strong>, <strong className="text-white">data modeling</strong>, and <strong className="text-white">ML / NLP</strong> solutions.
             </p>
 

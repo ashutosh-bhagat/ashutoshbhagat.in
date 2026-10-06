@@ -43,13 +43,13 @@ export default function About() {
               <h2 className="text-2xl sm:text-3xl font-display font-bold mb-3">About Me</h2>
               <div className="space-y-3 text-textMuted leading-relaxed text-sm sm:text-base">
                 <p className="text-left">
-                  I am an <strong className="text-white">Aspiring Data Engineer</strong> pursuing my Bachelor's in Computer Science and Design at <strong className="text-white">Sardar Vallabhbhai Patel Institute of Technology (SVIT Vasad)</strong>.
+                  I am an <strong className="text-white">Aspiring Data Analyst</strong> pursuing my Bachelor's in Computer Science and Design at <strong className="text-white">Sardar Vallabhbhai Patel Institute of Technology (SVIT Vasad)</strong>.
                 </p>
                 <p className="text-left">
-                  My technical focus centers on <strong className="text-white">SQL, ETL pipelines, dimensional data modeling (Medallion Architecture & Star Schema)</strong>, and data analytics. Alongside data engineering, I have a deep interest in <strong className="text-white">Machine Learning and NLP</strong>, building end-to-end solutions that transform raw, complex data into actionable insights.
+                  I specialise in turning raw data into clear, actionable insights and building <strong className="text-white">interactive dashboards in Power BI</strong>, writing complex <strong className="text-white">SQL queries</strong>, designing ETL pipelines, and performing end-to-end exploratory data analysis. I enjoy finding the story behind the numbers and presenting it in a way that drives real decisions.
                 </p>
                 <p className="text-left hidden sm:block">
-                  Having started my journey in Graphic Design, I combine an eye for visual design with solid database architecture to build user-friendly dashboards, scalable data workflows, and intuitive web applications.
+                  Beyond analytics, I have hands-on experience in <strong className="text-white">Machine Learning and NLP</strong> — from building recommendation systems to deploying ML backends with FastAPI. My background in Graphic Design gives me an edge in crafting dashboards and reports that are not just accurate, but genuinely easy to read.
                 </p>
               </div>
             </div>
