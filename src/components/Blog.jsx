@@ -1,13 +1,24 @@
 const blogs = [
   {
     id: 1,
-    title: "I Built a Home NAS from a Dead PC and a Forgotten Router and Learnt Networking",
+    title:
+      "I Built a Home NAS from a Dead PC and a Forgotten Router and Learnt Networking",
     excerpt:
       "A hands-on dive into repurposing old hardware into a functional home NAS, covering subnetting, static IPs, SMB shares, and everything networking in between.",
     tags: ["Networking", "NAS", "Linux", "Hardware"],
-    date: "Jul 2025",
+    date: "Jul 2026",
     readTime: "8 min read",
     url: "https://wirelessnetwork.hashnode.dev/i-built-a-home-nas-from-a-dead-pc-and-a-forgotten-router-and-learnt-networking",
+  },
+  {
+    id: 2,
+    title: "From Home NAS to a Self-Hosted Server",
+    excerpt:
+      "From setting up a home NAS to self-hosting services, this post explores the journey of transforming a simple network storage solution into a versatile server environment.",
+    tags: ["Networking", "Server", "Cloudflare", "NextCloud", "Self-Hosting"],
+    date: "Oct 2026",
+    readTime: "10 min read",
+    url: "https://wirelessnetwork.hashnode.dev/from-home-nas-to-a-self-hosted-server",
   },
 ];
 
